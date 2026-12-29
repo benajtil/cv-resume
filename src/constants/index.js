@@ -163,7 +163,7 @@ const timeline = {
   ],
   experience: [
     {
-      title: "Graphic Designer",
+      title: "Graphic Designer (Freelance / Commissions)",
       start: "2016",
       end: "Present",
       description:
@@ -174,7 +174,7 @@ const timeline = {
       modal: "",
     },
     {
-      title: "2D Assets Designer",
+      title: "2D Assets Designer (Freelance / Commissions)",
       start: "2019",
       end: "2021",
       description:
@@ -184,7 +184,7 @@ const timeline = {
       modal: "",
     },
     {
-      title: "IT Technician",
+      title: "IT Technician (Freelance / Commissions)",
       start: "2021",
       end: "2024",
       description:
@@ -194,7 +194,7 @@ const timeline = {
       modal: "",
     },
     {
-      title: "PC Builder",
+      title: "PC Builder (Freelance / Commissions)",
       start: "2021",
       end: "2024",
       description:
