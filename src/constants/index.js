@@ -110,7 +110,7 @@ const about = {
       { text: "Frontend/UI Developer" },
       { text: "Graphic Designer" },
       { text: "2D assets Designer" },
-      { text: "IT Techinician" },
+      { text: "IT Technician" },
       { text: "PC Builder" },
       { text: "Microcontroller-Based Vending System Integrator" },
     ],
@@ -228,7 +228,7 @@ const projects = [
     image: lakbayImg,
     languages: ["PHP", "HTML", "CSS", "JAVASCRIPT", "MySQL"],
     category: "Software", // 🟣 Added category
-    live: true,
+    live: false, // lakbaymarista.online is offline; set to true when it is back
   },
   {
     title: "Customer Segmentation",

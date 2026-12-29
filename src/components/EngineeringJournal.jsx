@@ -37,7 +37,7 @@ const journalEntries = [
     lesson:
       "A working interface is only one part of an application. I need to consider data validation, permissions, session handling, and how the backend processes requests.",
     tags: ["React", "PHP", "PostgreSQL"],
-    link: "https://github.com/benajtil/Komu_Web",
+    link: "https://github.com/benajtil/Komu_Webv2",
     linkLabel: "View repository",
   },
   {
@@ -53,7 +53,7 @@ const journalEntries = [
     lesson:
       "Visual design can help a project stand out, but usability still matters. Responsive layouts, clear navigation, and reliable interactions are important parts of the experience.",
     tags: ["React", "Tailwind CSS", "UI Design"],
-    link: "https://ben-os.vercel.app/",
+    link: "https://ben-os-qtex.vercel.app/",
     linkLabel: "View live portfolio",
   },
 ];

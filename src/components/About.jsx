@@ -271,7 +271,7 @@ export default function About({ isDarkMode = false }) {
             </div>
 
             <a
-              href="/resume/Junior%20Software%20Developer.pdf"
+              href="/resume/TIL-JUNIOR-FULL-STACK-DEVELOPER.pdf"
               download
               className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-purple-600 px-4 py-3 font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-purple-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400 focus-visible:ring-offset-2"
             >

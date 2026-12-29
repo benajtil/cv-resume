@@ -78,7 +78,7 @@ export default function GraphicDesignSlideshow() {
         className="relative w-full max-w-4xl mx-auto"
       >
         {/* glow background */}
-        <div className="absolute -inset-6 rounded-[2rem] blur-2xl opacity-40 bg-gradient-to-r from-gray-400 to-gray-100" />
+        <div className="absolute -inset-x-2 -inset-y-6 sm:-inset-6 rounded-[2rem] blur-2xl opacity-40 bg-gradient-to-r from-gray-400 to-gray-100" />
 
         {/* stacked cards */}
         <div className="relative rounded-[2rem] p-4 md:p-6 bg-white/5 border border-white/10 backdrop-blur-xl shadow-2xl">

@@ -10,7 +10,7 @@ import {
 
 import komuDashboard from "../assets/album/featured/komu-dashboard.png";
 
-const KOMU_GITHUB = "https://github.com/benajtil/Komu_Web";
+const KOMU_GITHUB = "https://github.com/benajtil/Komu_Webv2";
 
 const FeaturedWork = ({ isDarkMode = false }) => {
   const theme = {
